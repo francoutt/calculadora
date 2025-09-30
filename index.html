@@ -1,49 +1,47 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-<title> Aula JS </title>
-
+  <meta charset="UTF-8"> <!-- UTF-8 para acentos e caracteres especiais -->
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css"> <!-- importar o estilo css -->
 </head>
-
 <body>
-<h1> Minha calculadora</h1>
-<script>
-  
-alert ("Escolha os valores para conta");
-let simbulo = " ";
-do{
-let a = Number (prompt ("Digite o primeiro valor: ")); 
-let b = Number (prompt ("Digite o segundo valor: ")); 
-let opcao = Number (prompt ("Digite a opção sendo 1-Soma 2-Subtração 3-Divisão 4-Multiplicação 4-Sair: "));
-    switch (opcao){
+  <!-- para aplicar estilos no style.css, sem ficar tudo solto na tela-->
+  <div class="calculator">
+    <div class="display"> <!-- Visor -->
+      <div id="operation"></div> <!-- conta que ta sendo feita-->
+      <div id="result">0</div> <!-- conta atual ou resultado-->
+    </div>
+    <div class="buttons"> <!-- classe com todos os botões-->
+      <button class="btn function" data-action="CE">CE</button> <!--botão p/ apagar conta atual-->
+      <button class="btn function" data-action="C">C</button> <!-- reset da calculadora-->
+      <button class="btn function" data-action="backspace">⌫</button> <!--botão p/ apagar ultimo digito-->
+      <button class="btn operator" data-action="/">÷</button>
 
-    case 1: 
-    resultado = a + b;
-    simbulo = ("+");
-    break;
-    case 2:
-    resultado = a  - b;
-    simbulo = ("-");
-    break;
-    case 3:
-        if (a != 0 ){
-            resultado = a / b;
-            simbulo = ("/");
-        }
-        else {
-            alert ("Zero não pode ser dividido");
-        }
-    resultado = a / b;
-    break;
-    case 4:
-    resultado= a * b;
-    simbulo= ("*");
-    break;
-    default: 
-    alert ("Opção inválida");
-    }
-alert (`A conta feita foi de: ${a} ${simbulo} ${b}= ${resultado}`);
-}while (opcao != 5)
-</script>
+      <button class="btn number">7</button>
+      <button class="btn number">8</button>
+      <button class="btn number">9</button>
+      <button class="btn operator" data-action="*">×</button>
+
+      <button class="btn number">4</button>
+      <button class="btn number">5</button>
+      <button class="btn number">6</button>
+      <button class="btn operator" data-action="-">−</button>
+
+      <button class="btn number">1</button>
+      <button class="btn number">2</button>
+      <button class="btn number">3</button>
+      <button class="btn operator" data-action="+">+</button>
+
+      <button class="btn function" data-action="+/-">±</button>
+      <button class="btn number">0</button>
+      <button class="btn function" data-action=",">,</button>
+      <button class="btn equal" data-action="=">=</button>
+
+      <button class="btn function" data-action="%">%</button>
+    </div>
+  </div>
+  <!-- Importa os comandos JavaScript -->
+  <script src="script.js"></script>
 </body>
 </html>

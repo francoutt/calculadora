@@ -1,0 +1,81 @@
+/* estilo geral */
+body {
+    display: flex; /* deixar a calculadora no centro da tela */
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* centralizar mesmo vazia */
+    margin: 0;
+    background: #f1f1f1; /* cor do fundo */
+    font-family: "Segoe UI", Arial, sans-serif; /* fonte */
+  }
+  
+  .calculator {
+    width: 320px; /* manter o tamanho do vissor */
+    background: #fff; /* cor de fundo*/
+    border-radius: 10px; /* arredondar */
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2); /* deixar com aspecto de profudidade*/
+    overflow: hidden; /* mater tudo dentro da telinha*/
+  }
+  
+  .display {
+    background: #f9f9f9; 
+    padding: 20px; /* borda do visor */
+    text-align: right; /* posição dos números */
+    border-bottom: 1px solid #ccc; /* separar o visor dos botões*/
+    word-wrap: break-word; /* quebra de linhha*/
+  }
+  /* aparecia da operaçao*/
+  #operation {
+    font-size: 14px;
+    color: #777;
+    min-height: 20px; /* tamanho fixo mwsmo vazio */
+  }
+  /* aparecia do resultado*/
+  #result {
+    font-size: 32px;
+    font-weight: bold; /* em negrito */
+    margin-top: 5px;
+    color: #000;
+  }
+  
+  .buttons {
+    display: grid; /* grade de botões*/
+    grid-template-columns: repeat(4, 1fr); /* tamanho da grade*/
+  }
+  /* aparecia dos botões*/
+  .btn {
+    padding: 20px;
+    font-size: 18px;
+    border: 1px solid #ddd;
+    background: #f3f3f3;
+    cursor: pointer;
+    transition: background 0.2s; /* animação suave ao passar o mouse */
+  }
+  .btn:hover {
+    background: #e2e2e2; /* cor da animação  */
+  }
+  /* aparecia dos botões por tipo*/
+  .number {
+    background: #f9f9f9;
+    color: #000;
+  }
+  
+  .operator {
+    background: #e4e4e4;
+    color: #000;
+  }
+  
+  .function {
+    background: #d9d9d9;
+    color: #000;
+  }
+  
+  .equal {
+    background: #0078d7;
+    color: #fff;
+    font-weight: bold;
+  }
+  
+  .equal:hover {
+    background: #0064b5;
+  }
